@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/engine_safety_tests.dir/tests/engine_safety_tests.cpp.o -o engine_safety_tests  libderibit_engine.a /usr/lib/x86_64-linux-gnu/libboost_system.so.1.83.0 /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 

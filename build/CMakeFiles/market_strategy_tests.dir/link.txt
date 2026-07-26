@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/market_strategy_tests.dir/tests/market_strategy_tests.cpp.o -o market_strategy_tests  libderibit_engine.a /usr/lib/x86_64-linux-gnu/libboost_system.so.1.83.0 /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 

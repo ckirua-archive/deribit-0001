@@ -1,0 +1,2 @@
+/usr/bin/ar qc libderibit_engine.a CMakeFiles/deribit_engine.dir/src/json_rpc.cpp.o CMakeFiles/deribit_engine.dir/src/ws_transport.cpp.o CMakeFiles/deribit_engine.dir/src/market.cpp.o CMakeFiles/deribit_engine.dir/src/strategy.cpp.o CMakeFiles/deribit_engine.dir/src/rate_limiter.cpp.o CMakeFiles/deribit_engine.dir/src/order_reconciler.cpp.o CMakeFiles/deribit_engine.dir/src/engine.cpp.o
+/usr/bin/ranlib libderibit_engine.a

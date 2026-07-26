@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/expiry_timestamp_tests.dir/tests/expiry_timestamp_tests.cpp.o -o expiry_timestamp_tests  libderibit_engine.a /usr/lib/x86_64-linux-gnu/libboost_system.so.1.83.0 /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 

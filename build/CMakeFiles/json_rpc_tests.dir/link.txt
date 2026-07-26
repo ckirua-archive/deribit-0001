@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/json_rpc_tests.dir/tests/json_rpc_tests.cpp.o -o json_rpc_tests  libderibit_engine.a /usr/lib/x86_64-linux-gnu/libboost_system.so.1.83.0 /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 
